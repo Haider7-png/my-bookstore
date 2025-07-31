@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A03A282-E9AA-4267-8746-644AB55F84FA}|BookStoreApp\\BookStoreApp.csproj|c:\\users\\pc\\source\\repos\\bookstoreapp\\bookstoreapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A03A282-E9AA-4267-8746-644AB55F84FA}|BookStoreApp\\BookStoreApp.csproj|solutionrelative:bookstoreapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A03A282-E9AA-4267-8746-644AB55F84FA}|BookStoreApp\\BookStoreApp.csproj|c:\\users\\pc\\source\\repos\\bookstoreapp\\bookstoreapp\\views\\author\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A03A282-E9AA-4267-8746-644AB55F84FA}|BookStoreApp\\BookStoreApp.csproj|solutionrelative:bookstoreapp\\views\\author\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A03A282-E9AA-4267-8746-644AB55F84FA}|BookStoreApp\\BookStoreApp.csproj|c:\\users\\pc\\source\\repos\\bookstoreapp\\bookstoreapp\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A03A282-E9AA-4267-8746-644AB55F84FA}|BookStoreApp\\BookStoreApp.csproj|solutionrelative:bookstoreapp\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A03A282-E9AA-4267-8746-644AB55F84FA}|BookStoreApp\\BookStoreApp.csproj|c:\\users\\pc\\source\\repos\\bookstoreapp\\bookstoreapp\\views\\author\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A03A282-E9AA-4267-8746-644AB55F84FA}|BookStoreApp\\BookStoreApp.csproj|solutionrelative:bookstoreapp\\views\\author\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\BookStoreApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookStoreApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\BookStoreApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BookStoreApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:23:13.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\BookStoreApp\\Views\\Category\\Details.cshtml",
+              "RelativeDocumentMoniker": "BookStoreApp\\Views\\Category\\Details.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\BookStoreApp\\Views\\Category\\Details.cshtml",
+              "RelativeToolTip": "BookStoreApp\\Views\\Category\\Details.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:22:15.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\BookStoreApp\\Views\\Author\\Details.cshtml",
+              "RelativeDocumentMoniker": "BookStoreApp\\Views\\Author\\Details.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\BookStoreApp\\Views\\Author\\Details.cshtml",
+              "RelativeToolTip": "BookStoreApp\\Views\\Author\\Details.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:21:51.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\BookStoreApp\\Views\\Author\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookStoreApp\\Views\\Author\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pc\\source\\repos\\BookStoreApp\\BookStoreApp\\Views\\Author\\Index.cshtml",
+              "RelativeToolTip": "BookStoreApp\\Views\\Author\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T08:20:51.307Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
